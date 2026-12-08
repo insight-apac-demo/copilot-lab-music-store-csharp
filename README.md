@@ -31,6 +31,7 @@ If you want to view alternative suggestions, or discover other ways to use GitHu
 
 In order to complete the steps in this lab you will need:
 
+- A Windows machine. This lab uses Visual Studio and SQL Server LocalDB, which are Windows only.
 - Visual Studio 2022 (v17.4 or later is required). Community edition is fine to use.
   - Make sure to have the C# web workload installed.
   - Ensure that LocalDb is installed (it should be by default).
